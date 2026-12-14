@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#F8F8F8">
-  <meta name="description" content="Fenixpace is a space to plan intentionally, keep your commitments, track your consistency, and grow alongside others. Join for free.">
+  <meta name="description" content="Fenixpace brings personal planning, commitments, consistency tracking, and community features together in one intentional productivity space.">
   <title>Fenixpace — Make room for what matters</title>
   <link rel="icon" href="https://res.cloudinary.com/de6ugcwgm/image/upload/v1794849952/logo_b018zu.jpg" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -149,15 +149,6 @@
       align-items: center;
       gap: 9px;
     }
-
-    .fp-nav-login {
-      padding: 10px 13px;
-      color: #4b5563;
-      font-size: 12px;
-      font-weight: 600;
-    }
-
-    .fp-nav-login:hover { color: var(--fp-green); }
 
     .fp-menu-button {
       display: none;
@@ -1383,6 +1374,37 @@
       line-height: 1.7;
     }
 
+
+    .fp-free-banner-status {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 0 16px;
+      border: 1px solid #f1e3d9;
+      border-radius: 10px;
+      color: #bd5c18;
+      background: #fff8f3;
+      font-size: 11px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .fp-membership-note {
+      margin-top: auto;
+      padding-top: 16px;
+      border-top: 1px solid #eef0f2;
+      color: #929aa4;
+      text-align: center;
+      font-size: 10px;
+      font-weight: 600;
+    }
+
+    .fp-final-note .fp-final-inner {
+      justify-content: center;
+      text-align: center;
+    }
+
     /* Pricing responsive layouts */
     @media (max-width: 900px) {
       .fp-pricing-grid {
@@ -1496,7 +1518,6 @@
 
       .fp-nav-links a:last-child { border-bottom: 0; }
       .fp-nav-actions { margin-left: auto; }
-      .fp-nav-login { display: none; }
 
       .fp-hero { padding: 60px 0 64px; }
 
@@ -1609,21 +1630,20 @@
 <body>
   <header class="fp-nav">
     <div class="fp-container fp-nav-inner">
-      <a class="fp-brand" href="https://fenixpace.space" aria-label="Fenixpace home">
+      <div class="fp-brand" aria-label="Fenixpace">
         <img src="https://res.cloudinary.com/de6ugcwgm/image/upload/v1794849952/logo_b018zu.jpg" alt="Fenixpace logo">
         <span class="fp-brand-name">Fenixpace</span>
-      </a>
+      </div>
 
       <nav class="fp-nav-links" id="fpNavLinks" aria-label="Main navigation">
         <a href="#features">Features</a>
         <a href="#how-it-works">How it works</a>
-        <a href="#plans">Plans</a>
+        <a href="#plans">Memberships</a>
         <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
       </nav>
 
       <div class="fp-nav-actions">
-        <a class="fp-nav-login" href="https://www.fenixpace.space/accounts/sign_up/">Sign in</a>
-        <a class="fp-button fp-button-dark" href="https://www.fenixpace.space/accounts/sign_up/">Get started <span class="fp-arrow">↗</span></a>
         <button class="fp-menu-button" id="fpMenuButton" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="fpNavLinks">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
             <path d="M4 7h16M4 12h16M4 17h16"/>
@@ -1642,14 +1662,13 @@
           <p>Fenixpace brings your plans, commitments, and progress into one intentional space. Make your time count, build consistency, and grow alongside people moving in the same direction.</p>
 
           <div class="fp-hero-actions">
-            <a class="fp-button fp-button-primary" href="https://www.fenixpace.space/accounts/sign_up/">Create your free account <span class="fp-arrow">↗</span></a>
             <a class="fp-button fp-button-outline" href="#features">Explore Fenixpace <span class="fp-arrow">↓</span></a>
           </div>
 
           <div class="fp-hero-footnote">
-            <span></span> Free to join
-            <span></span> Core productivity tools included
-            <span></span> Optional supporter memberships
+            <span></span> Core productivity tools
+            <span></span> Personal progress tracking
+            <span></span> Optional community features
           </div>
         </div>
 
@@ -1802,8 +1821,8 @@
         <div class="fp-steps">
           <article class="fp-step">
             <span class="fp-step-number">01</span>
-            <h3>Create your free account</h3>
-            <p>Join Fenixpace and set up your own space. The core productivity and social experience is available without a paid membership.</p>
+            <h3>Set up a personal workspace</h3>
+            <p>Fenixpace brings your priorities, commitments, and progress into one personal space. Core productivity tools are available without a paid membership.</p>
           </article>
 
           <article class="fp-step">
@@ -1825,12 +1844,12 @@
       <div class="fp-container">
 
         <div class="fp-section-heading">
-          <span class="fp-eyebrow">Straightforward memberships</span>
-          <h2>The core stays free.</h2>
+          <span class="fp-eyebrow">Product and membership information</span>
+          <h2>A free core experience, with optional memberships.</h2>
           <p>
-            Fenixpace is built to make meaningful progress accessible.
-            Join for free, explore the experience, and support the project
-            through an optional membership whenever you're ready.
+            Fenixpace combines personal productivity tools with community
+            features. The core experience is free to use. Optional supporter
+            memberships add recognition and additional features.
           </p>
         </div>
 
@@ -1854,40 +1873,11 @@
           </div>
 
           <div class="fp-free-banner-action">
-            <a class="fp-button fp-button-dark" href="https://fenixpace.space">
-              Create a free account <span class="fp-arrow">↗</span>
-            </a>
+            <span class="fp-free-banner-status">Core experience · Free</span>
           </div>
         </div>
 
-        <!-- Currency selector -->
-        <div class="fp-pricing-controls">
-          <span class="fp-pricing-rate">
-            Latest available rate: 1 USD ≈ 53.60 EGP
-          </span>
-
-          <div class="fp-currency-switch" role="group" aria-label="Choose display currency">
-            <button
-              class="fp-currency-button is-active"
-              type="button"
-              data-currency="EGP"
-              aria-pressed="true"
-            >
-              EGP
-            </button>
-
-            <button
-              class="fp-currency-button"
-              type="button"
-              data-currency="USD"
-              aria-pressed="false"
-            >
-              USD
-            </button>
-          </div>
-        </div>
-
-        <!-- Paid memberships -->
+        <!-- Optional membership information -->
         <div class="fp-pricing-grid">
 
           <!-- Early Supporter -->
@@ -1909,12 +1899,7 @@
             </div>
 
             <div class="fp-pricing-price">
-              <span
-                class="fp-price-amount"
-                data-egp="100"
-                data-usd="1.87"
-                aria-live="polite"
-              >EGP 100</span>
+              <span class="fp-price-amount">EGP 100</span>
               <span class="fp-pricing-period">/ month</span>
             </div>
 
@@ -1942,9 +1927,7 @@
               </li>
             </ul>
 
-            <a class="fp-pricing-button" href="https://fenixpace.space/support">
-              Choose Early Supporter <span>→</span>
-            </a>
+            <div class="fp-membership-note">Membership details</div>
           </article>
 
           <!-- Power Supporter -->
@@ -1966,12 +1949,7 @@
             </div>
 
             <div class="fp-pricing-price">
-              <span
-                class="fp-price-amount"
-                data-egp="250"
-                data-usd="4.66"
-                aria-live="polite"
-              >EGP 250</span>
+              <span class="fp-price-amount">EGP 250</span>
               <span class="fp-pricing-period">/ month</span>
             </div>
 
@@ -2007,9 +1985,7 @@
               </li>
             </ul>
 
-            <a class="fp-pricing-button" href="https://fenixpace.space/support">
-              Become a Power Supporter <span>→</span>
-            </a>
+            <div class="fp-membership-note">Membership details</div>
           </article>
 
           <!-- Family Member -->
@@ -2031,12 +2007,7 @@
             </div>
 
             <div class="fp-pricing-price">
-              <span
-                class="fp-price-amount"
-                data-egp="500"
-                data-usd="9.33"
-                aria-live="polite"
-              >EGP 500</span>
+              <span class="fp-price-amount">EGP 500</span>
               <span class="fp-pricing-period">/ month</span>
             </div>
 
@@ -2080,9 +2051,7 @@
               </li>
             </ul>
 
-            <a class="fp-pricing-button" href="https://fenixpace.space/support">
-              Join as a Family Member <span>→</span>
-            </a>
+            <div class="fp-membership-note">Membership details</div>
           </article>
 
         </div>
@@ -2158,9 +2127,10 @@
         </div>
       </div>
         <p class="fp-pricing-footnote">
-          Supporter memberships are optional. USD amounts are approximate
-          conversions; current pricing and payment options are confirmed
-          on the checkout page.
+          Supporter memberships are optional. Amounts shown are informational
+          reference prices only. This page does not provide account
+          registration, membership purchase, checkout, or payment processing.
+          For questions, use the contact details below.
         </p>
 
       </div>
@@ -2186,8 +2156,8 @@
           </details>
 
           <details class="fp-faq-item">
-            <summary>Where can I see the current prices?</summary>
-            <p>Visit the <a href="https://fenixpace.space/support" style="color:var(--fp-green);font-weight:700">Go-Premium page</a> for current monthly prices and checkout options. This landing page does not process payments.</p>
+            <summary>Can I register or purchase a membership from this page?</summary>
+            <p>No. This is a standalone information page. It explains Fenixpace and its optional membership features, but it does not provide account registration, checkout, or payment functionality.</p>
           </details>
 
           <details class="fp-faq-item">
@@ -2204,16 +2174,12 @@
       </div>
     </section>
 
-    <section class="fp-final-cta">
+    <section class="fp-final-cta fp-final-note">
       <div class="fp-container fp-final-inner">
         <div>
-          <h2>Your next step doesn't need to be a big one.</h2>
-          <p>Start with a free account. Build from there, at your own pace.</p>
+          <h2>Make room for what matters.</h2>
+          <p>Fenixpace brings planning, commitments, consistency tracking, and community into one intentional productivity experience.</p>
         </div>
-
-        <a class="fp-button fp-button-primary" href="https://www.fenixpace.space/accounts/sign_up/">
-          Get started for free <span class="fp-arrow">↗</span>
-        </a>
       </div>
     </section>
   </main>
@@ -2224,16 +2190,16 @@
 
         <!-- Brand -->
         <div class="fp-footer-brand">
-          <a class="fp-brand" href="https://fenixpace.space/" aria-label="Fenixpace home">
+          <div class="fp-brand" aria-label="Fenixpace">
             <img src="https://res.cloudinary.com/de6ugcwgm/image/upload/v1794849952/logo_b018zu.jpg" alt="Fenixpace logo" width="38" height="38">
             <span class="fp-brand-name">Fenixpace</span>
-          </a>
+          </div>
 
-          <p>A space to grow, consistently. Plan intentionally, follow through, and make room for what matters.</p>
+          <p>A productivity and community platform for planning intentionally, following through, tracking progress, and making room for what matters.</p>
         </div>
 
         <!-- Contact information -->
-        <div class="fp-footer-contact" aria-label="Contact information">
+        <div class="fp-footer-contact" id="contact" aria-label="Contact information">
           <h3 class="fp-footer-heading">Get in touch</h3>
 
           <a
@@ -2295,9 +2261,6 @@
         <!-- Footer navigation -->
         <nav class="fp-footer-links" aria-label="Footer navigation">
           <a href="https://fenixpace.space/contact">Contact us</a>
-          <a href="https://fenixpace.space/support">Go Premium</a>
-          <a href="https://fenixpace.space/refund-policy">Refund Policy</a>
-          <a href="https://www.fenixpace.space/accounts/sign_up/">Sign in</a>
         </nav>
 
       </div>
